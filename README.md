@@ -80,11 +80,17 @@ Everything profiled for aWATTar is published on APIs.io rather than in this repo
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Awattar Webhooks](https://apis.io/asyncapis/awattar/awattar-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Awattar Agentic Access](https://apis.io/agentic-access/awattar/awattar-agentic-access/)
+- [aWATTar Agentic Access](https://apis.io/agentic-access/awattar/awattar-agentic-access/)
 
 #### JSON Schema (1)
 
@@ -108,7 +114,7 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Awattar Market Data Example](https://apis.io/examples/awattar/awattar-market-data-example/)
+- [aWATTar Market Data Example](https://apis.io/examples/awattar/awattar-market-data-example/)
 
 #### Collections (1)
 
@@ -116,35 +122,42 @@ Postman and Open Collection request collections.
 
 - [aWATTar Market Data API](https://apis.io/collections/awattar/open-awattar-market-data-api/)
 
-#### Governance rules (1)
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [aWATTar Market Data Api Phrasing Overlay](https://apis.io/overlays/awattar/awattar-market-data-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [aWATTar — jsonschema rules](https://apis.io/rules/awattar/awattar-jsonschema-spectral-rules/)
+- [aWATTar API Rules](https://apis.io/rules/awattar/awattar-rules/)
 
 #### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Awattar Domain Security](https://apis.io/security/awattar/awattar-domain-security/)
+- [aWATTar Domain Security](https://apis.io/security/awattar/awattar-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Awattar Plans Pricing](https://apis.io/plans/awattar/awattar-plans-pricing/)
+- [aWATTar Plans Pricing](https://apis.io/plans/awattar/awattar-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Awattar Rate Limits](https://apis.io/rate-limits/awattar/awattar-rate-limits/)
+- [aWATTar Rate Limits](https://apis.io/rate-limits/awattar/awattar-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Awattar Finops](https://apis.io/finops/awattar/awattar-finops/)
+- [aWATTar Finops](https://apis.io/finops/awattar/awattar-finops/)
 
 ## Where to find this API
 
@@ -154,10 +167,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://www.awattar.at/services/api)
 - [Pricing](https://www.awattar.at/tariffs/hourly)
 - [Blog](https://www.awattar.at/blog)
+- [Privacy policy](https://www.awattar.at/company/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 27.5** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 27.5** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -168,7 +182,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 11.9 |
 | Access clarity | 15.8 |
 
-**Agent readiness 30.3** — agent-ready
+**Agent readiness 29.1** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -191,6 +205,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | na |
 
 **Regulatory alignment 9.0** — Energy & Utilities
 
