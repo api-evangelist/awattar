@@ -171,18 +171,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 27.5** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 28.0** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 53.8 |
+| Discoverability | 73.2 |
+| Contract quality | 58.6 |
 | Contract governance | 9.8 |
-| Operational transparency | 10.5 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 11.9 |
-| Access clarity | 15.8 |
+| Access clarity | 12.8 |
 
-**Agent readiness 29.1** — agent-ready
+**Agent readiness 28.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -207,8 +207,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 9.0** — Energy & Utilities
+**Regulatory alignment 4.1** — Energy & Utilities
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/awattar/](https://apis.io/providers/awattar/).
 
